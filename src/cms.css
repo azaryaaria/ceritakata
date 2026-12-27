@@ -1,0 +1,203 @@
+.navbarCmsContainer a{
+    padding: 0px 15px;
+}
+
+.navbarCmsContainer{
+    align-items: center;
+    display: flex;
+    gap: 160px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.navbarCmsContainer a.active,
+.navbarCmsContainer a[aria-current="page"] {
+    background-color: #6a4aa8;
+    color: #fff;
+    border-radius: 25px;
+}
+
+.totalStories{
+    border-radius: 15px;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    margin: 40px 0;
+    width: 150px;
+    background-color: rgb(7, 146, 118);
+}
+
+.addStory{
+    padding: 2px 5px;
+    border-radius: 10px;
+    background-color: #345a30;
+}
+
+.filterLevel{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    gap: 15px;
+    padding: 0;
+}
+
+.filterLevel a.active,
+.filterLevel a[aria-current='page']{
+    background-color: #345a30;
+}
+
+
+.filterLevel a{
+    border-radius: 15px;
+    padding: 5px 15px;
+}
+
+.storiesList {
+  display: grid;
+  grid-template-columns: 1fr 140px 120px;   /* judul fleksibel | level | status */
+  align-items: center;
+  gap: 16px;
+}
+
+.storiesList .title {
+  min-width: 0;                              /* supaya teks panjang bisa dipotong, bukan melebarkan kolom */
+}
+
+.storiesList .title p {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lvl {
+  justify-self: start;                       /* badge sepanjang teksnya, tidak melebar */
+  padding: 4px 16px;
+  border-radius: 999px;
+  color: #fff;
+}
+
+.lvl p {
+  margin: 0;
+}
+
+.storyForm {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 760px;
+  margin: 40px auto 80px;
+}
+
+.formField { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.formRow   { display: flex; gap: 16px; }
+
+.storyForm input[type="text"],
+.storyForm input[type="url"],
+.storyForm input[type="number"],
+.storyForm select,
+.storyForm textarea {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #3a3126;
+  background: #26201a;
+  color: inherit;
+  font: inherit;
+}
+
+.actionIcon{
+    width: 75px;
+    justify-content: center;
+    display: flex;
+    gap: 15px;
+}
+
+.vocabBox { border: 1px solid #3a3126; border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+.vocabRow { display: grid; grid-template-columns: 1fr 150px 1.4fr auto; gap: 10px; }
+
+.formCheck { display: flex; align-items: center; gap: 8px; }
+
+.btnPrimary { padding: 12px 20px; border: 0; border-radius: 999px; background: #3f6b3a; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.btnPrimary:disabled { opacity: .6; cursor: not-allowed; }
+.btnGhost { padding: 8px 14px; border: 1px solid #3a3126; border-radius: 10px; background: transparent; color: inherit; font: inherit; cursor: pointer; align-self: flex-start; }
+
+.msgOk    { background: #2b3626; color: #8fc983; padding: 10px 14px; border-radius: 10px; margin: 0; }
+.msgError { background: #3a2222; color: #f0a0a0; padding: 10px 14px; border-radius: 10px; margin: 0; }
+
+@media (max-width: 700px) {
+  .formRow { flex-direction: column; }
+  .vocabRow { grid-template-columns: 1fr; }
+}
+
+
+.quizBox {
+    margin: 28px 0;
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+.quizBox legend {
+    padding: 0 10px;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.quizFormCard {
+    padding: 20px;
+    margin-bottom: 18px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface, #1b1b1b);
+}
+
+.quizFormHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.quizFormHeader h3 {
+    margin: 0;
+}
+
+.quizFormOptions {
+    display: grid;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.quizFormOption {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.quizFormOption input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #668b58;
+    flex-shrink: 0;
+}
+
+.quizFormOption input[type="text"] {
+    flex: 1;
+    min-width: 0;
+}
+
+.quizFormHint {
+    color: #777;
+    font-size: 13px;
+    margin: 10px 0 20px;
+}
+
+@media (max-width: 600px) {
+    .quizBox {
+        padding: 14px;
+    }
+
+    .quizFormCard {
+        padding: 14px;
+    }
+}

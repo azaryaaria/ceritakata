@@ -1,0 +1,30 @@
+.word-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 14px;
+  margin: 20px 0 30px;
+  width: 100%;
+}
+
+.word-card {
+  padding: 14px 16px;
+  border: 1px solid #3a3126;
+  border-radius: 14px;
+  background: #26201a;
+  
+}
+
+.word-card h3 {
+  margin: 0 0 4px;
+}
+
+.word-card p {
+  margin: 6px 0 0;
+  color: #cdbda6;
+}
+
+.word-pos {
+  font-size: 12px;
+  font-weight: 700;
+  color: #8fc983;
+}
