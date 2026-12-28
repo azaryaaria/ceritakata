@@ -9,19 +9,19 @@ html {
 [data-level="advanced" i]   { --hero-bg: #2f2742; --accent: #6a4aa8; --title: #c0a8f0; }
 
 :root {
-    --bg: #fdf6ee;
-    --card: #fffaf3;
-    --ink: #3b2a1a;
-    --muted: #6b5a48;
-    --green: #3f6b3a;
-    --green-soft: #e6efd5;
-    --blue: #2f6fc0;
-    --blue-soft: #dcebfa;
-    --purple: #6a4aa8;
-    --purple-soft: #e8e0f5;
-    --sand: #fbe9cf;
+    --bg: #1d1812;
+    --card: #26201a;
+    --ink: #f6ead9;
+    --muted: #cdbda6;
+    --green: #8fc983;
+    --green-soft: #2b3626;
+    --blue: #8dbcf2;
+    --blue-soft: #1f2d3f;
+    --purple: #c0a8f0;
+    --purple-soft: #2f2742;
+    --sand: #33291c;
     --gold: #f2b134;
-    --line: #eadfce;
+    --line: #3a3126;
     box-sizing: border-box;
     padding-top: env(safe-area-inset-top, 0px);
     padding-bottom: env(safe-area-inset-bottom, 0px);
