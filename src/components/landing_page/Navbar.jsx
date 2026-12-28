@@ -1,6 +1,7 @@
 import React from "react"
 import '../../LandingPage.css'
 import { NavLink, useParams } from "react-router-dom"
+import logo from '../../assets/Logo.png'
 
 const navList = {
     home: {
@@ -21,7 +22,7 @@ const Navbar = () => {
     return(
         <header>
             <NavLink className="logo" to="/">
-                <img className="logoIcon" src="\src\assets\Logo.png" alt="" />
+                <img className="logoIcon" src={logo} alt="" />
                 <span>Cerita<b>Kata</b><small>Learn English Through Stories</small></span>
             </NavLink>
             

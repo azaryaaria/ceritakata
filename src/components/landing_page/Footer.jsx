@@ -1,5 +1,6 @@
 import React from "react";
 import '../../LandingPage.css'
+import logo from '../../assets/Logo.png'
 
 
 const Footer = () => {
@@ -7,7 +8,7 @@ const Footer = () => {
     <footer>
       <div className="wrap in">
         <a className="logo" href="#">
-            <img className="logoIcon" src="\src\assets\Logo.png" alt="" />
+            <img className="logoIcon" src={logo} alt="" />
             <span>Cerita<b>Kata</b><small>Learn English Through Stories</small></span>
         </a>
         <div className="footerLogo" aria-label="Media sosial"><a href="https://www.instagram.com/azaryaaria">
