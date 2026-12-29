@@ -151,6 +151,30 @@ header {
     width: 45%;
 }
 
+@media(max-width: 320px){
+    .logoIcon{
+        width: 25vw;
+    }
+    .logo span small{
+        font-size: 3.2vw;
+    }
+    .logo span{
+        font-size: 7vw;
+    }
+}
+
+@media(max-width: 360px){
+    .logoIcon{
+        width: 25vw;
+    }
+    .logo span small{
+        font-size: 3.2vw;
+    }
+    .logo span{
+        font-size: 7vw;
+    }
+}
+
 .logo b {
     color: var(--green);
 }
@@ -381,7 +405,7 @@ h2 {
     display: inline-block;
     color: #fff;
     font-weight: 700;
-    font-size: 13px;
+    font-size: 0.62rem;
     padding: 3px 14px;
     border-radius: 999px;
 }
@@ -419,7 +443,6 @@ h2 {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
     border-radius: 15px;
     padding: 8px 15px;
 
@@ -430,6 +453,12 @@ h2 {
     white-space: nowrap;
     text-decoration: none;
     transition: 0.3s;
+}
+
+@media(max-width: 320px){
+    .level .go{
+        font-size: 4vw;
+    }
 }
 
 .level .go:hover{
